@@ -18,6 +18,7 @@ const { count } = storeToRefs(countStore)
       >
         +
       </button>
+      <div class="text-3xl text-red-500">{{ count }}</div>
       <button
         @click="countStore.decrement"
         :disabled="count === 0"
