@@ -19,7 +19,7 @@
 
 <script setup lang="ts">
 const templateMessages = {
-  title: ['vue-router v4', 'pinia v3', 'tailwindcss v4', 'eslint', 'prettier', 'fuck!'],
+  title: ['vue-router v4', 'pinia v3', 'tailwindcss v4', 'eslint', 'prettier', 'axios'],
   context: '我给自己学习前后端制作的万用模板不论构建任何项目都能用得上',
 }
 </script>
